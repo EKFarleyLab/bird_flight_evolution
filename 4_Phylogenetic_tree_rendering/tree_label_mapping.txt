@@ -1,0 +1,43 @@
+anoCar,Green anole lizard
+cheMyd,Green sea turtle
+chrPic,Painted turtle
+gavGan,Gharial
+croPor,Saltwater crocodile
+allSin,Chinese alligator
+allMis,American alligator
+strCam,Ostrich
+anoDid,Little bush moa
+notPer,Chilean tinamou
+eudEle,Elegant crested tinamou
+tinGut,White-throated tinamou
+cryCin,Thicket tinamou
+droNov,Emu
+casCas,Southern cassowary
+aptRow,Okarito brown kiwi
+aptOwe,Little spotted kiwi
+aptHaa,North Island brown kiwi
+rhePen,Lesser rhea
+rheAme,Greater rhea
+anaPla,Mallard duck
+melGal,Wild turkey
+galGal,Chicken
+mesUni,Brown mesite
+colLiv,Common pigeon
+cucCan,Common cuckoo
+chaPel,Chimney swift
+calAnn,Anna's hummingbird
+chaVoc,Killdeer
+balReg,Grey crowned crane
+nipNip,Crested ibis
+fulGla,Northern fulmar
+pygAde,Adelie penguin
+aptFor,Emperor penguin
+halLeu,Bald eagle
+lepDis,Cuckoo roller
+picPub,Downy woodpecker
+falPer,Peregrine falcon
+melUnd,Common parakeet
+corBra,American crow
+pseHum,Tibetan ground tit
+ficAlb,Collared flycatcher
+taeGut,Zebra finch
