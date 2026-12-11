@@ -5,4 +5,4 @@ Step 3: Prepare for STAR aligner with galgal7b gtf or gene models from TOGA2 ( h
       Step 3b: genomeGenerate for STAR aligner (  )
 Step 4: Run STAR, sort output BAM file, and calculate featureCounts. (e.g. rnaseq_star_run_commands_2026_ostrich.py )
 Step 5: Calculate tpm with python script ( analyze_featureCounts_output_2026_short.ipynb ) 
-Step 6: DEseq2
+Step 6: DEseq2 (e.g. preprocess_for_deseq2_tin.py, deseq_analysis_tin.py)
