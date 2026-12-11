@@ -2,7 +2,7 @@ Step 1: Download files (download_srrs.sh )
 Step 2: NGmerge ( run_ngmerge_and_cleanup4.sh )
 Step 3: STAR aligner with galgal7b gtf or gene models from TOGA2 ( https://genome.senckenberg.de/download/TOGA2/ )
       Step 3a: Modify file from TOGA2
-      Step 3b: Make index for STAR aligner
+      Step 3b: genomeGenerate for STAR aligner (  )
 Step 4: Run STAR, sort output BAM file, and calculate featureCounts. (e.g. rnaseq_star_run_commands_2026_ostrich.py )
 Step 5: Calculate tpm with python script ( analyze_featureCounts_output_2026_short.ipynb ) 
 Step 6: DEseq2
