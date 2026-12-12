@@ -1,4 +1,6 @@
-Step 1: Download files (download_srrs.sh )
+For Fig. 3F, Fig. 4DE, Table S3
+
+Step 1: Download files ( download_srrs.sh )
 Step 2: NGmerge ( run_ngmerge_and_cleanup4.sh )
 Step 3: Prepare for STAR aligner with galgal7b gtf or gene models from TOGA2 ( https://genome.senckenberg.de/download/TOGA2/ )
       Step 3a: Modify file from TOGA2
