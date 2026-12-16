@@ -1,6 +1,5 @@
 For Fig. 1BC
-Color existing phylogenetic trees for specific enhancer elements (plot_phylo_tree_fig_1_062126.R)
--Uses 07_cnees_phyloAcc_results/07_cnees/results/orig_v1_phyloAcc/Combined_post_Z_M2-1.txt/Combined_post_Z_M2-1.txt
+Color existing phylogenetic trees for specific enhancer elements (plot_phylo_tree_fig_1_062126.R using 26_05_31_parsing_phyloacc_output.txt). This code uses 07_cnees_phyloAcc_results/07_cnees/results/orig_v1_phyloAcc/Combined_post_Z_M2-1.txt/Combined_post_Z_M2-1.txt from https://datadryad.org/dataset/doi:10.5061/dryad.v72d325
 
 Fig. 5B, Fig. S3, Fig. S4
 
