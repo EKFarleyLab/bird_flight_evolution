@@ -1,5 +1,6 @@
 For Fig. 1BC
 Color existing phylogenetic trees for specific enhancer elements (plot_phylo_tree_fig_1_062126.R)
+-Uses 07_cnees_phyloAcc_results/07_cnees/results/orig_v1_phyloAcc/Combined_post_Z_M2-1.txt/Combined_post_Z_M2-1.txt
 
 Fig. 5B, Fig. S3, Fig. S4
 
